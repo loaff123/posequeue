@@ -1,0 +1,131 @@
+{
+  "base": 12,
+  "move": 4,
+  "limit": 820,
+  "parties": [
+    {
+      "name": "Couple",
+      "size": 2,
+      "by": 0
+    },
+    {
+      "name": "Grandparents",
+      "size": 3,
+      "by": 410
+    },
+    {
+      "name": "Lane parents",
+      "size": 2,
+      "by": 0
+    },
+    {
+      "name": "Reed parents",
+      "size": 2,
+      "by": 0
+    },
+    {
+      "name": "Siblings",
+      "size": 4,
+      "by": 0
+    },
+    {
+      "name": "Children",
+      "size": 3,
+      "by": 550
+    },
+    {
+      "name": "Friends",
+      "size": 6,
+      "by": 0
+    },
+    {
+      "name": "Witnesses",
+      "size": 2,
+      "by": 0
+    }
+  ],
+  "shots": [
+    {
+      "title": "Both families",
+      "seconds": 88,
+      "who": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "title": "The witnesses",
+      "seconds": 38,
+      "who": [
+        0,
+        7
+      ]
+    },
+    {
+      "title": "Four generations",
+      "seconds": 55,
+      "who": [
+        0,
+        1,
+        5
+      ]
+    },
+    {
+      "title": "Friends",
+      "seconds": 60,
+      "who": [
+        0,
+        6,
+        7
+      ]
+    },
+    {
+      "title": "Lane family",
+      "seconds": 45,
+      "who": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "title": "Reed family",
+      "seconds": 40,
+      "who": [
+        0,
+        3,
+        5
+      ]
+    },
+    {
+      "title": "Grandparents",
+      "seconds": 45,
+      "who": [
+        0,
+        1
+      ]
+    },
+    {
+      "title": "Parents",
+      "seconds": 46,
+      "who": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "title": "Siblings and friends",
+      "seconds": 55,
+      "who": [
+        0,
+        4,
+        6
+      ]
+    }
+  ]
+}

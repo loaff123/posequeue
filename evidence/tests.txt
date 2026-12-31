@@ -1,0 +1,31 @@
+✔ CSPLib 039 · nine-piece rehearsal, Barbara Smith (7.966935ms)
+✔ wedding · every option and exact cap (28.701319ms)
+✔ impossible even alone (1.511376ms)
+✔ two individually feasible shots miss departure together (0.499813ms)
+✔ 30 parties, elapsed outside supported cap (0.830484ms)
+✔ quote and qualify membership names (3.428774ms)
+✔ CLI input length cap includes streaming files (82.534539ms)
+✔ invalid permutation (0.369309ms)
+✔ reject extra key (0.284363ms)
+✔ reject missing party (0.32363ms)
+✔ reject blank (0.181129ms)
+✔ reject duplicate (0.139347ms)
+✔ reject empty group (0.177804ms)
+✔ reject duplicate participant (0.167409ms)
+✔ reject unknown person (0.171415ms)
+✔ reject negative duration (0.465552ms)
+✔ reject out of range (0.103854ms)
+✔ reject fraction (0.099598ms)
+✔ reject formula (0.142462ms)
+✔ reject newline (0.105416ms)
+✔ reject bidi (0.247208ms)
+✔ reject too many (0.097084ms)
+✔ each party ready at the start of its first change, independent of idle (2.586954ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 196.093575
