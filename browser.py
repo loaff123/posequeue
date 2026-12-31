@@ -9,6 +9,7 @@ import shutil
 import subprocess
 import threading
 from urllib.parse import urljoin
+from urllib.request import urlopen
 from playwright.sync_api import sync_playwright
 from release import ROOT, WEB
 
@@ -164,13 +165,12 @@ if __name__=='__main__':
     assert sorted(p.name for p in target.iterdir())==sorted(WEB)
     with serve(target.parent,args.live) as base,sync_playwright() as pw:
         b=pw.chromium.launch(executable_path=shutil.which('chromium'))
-        api=pw.request.new_context()
         print('Chromium',b.version,'live' if args.live else 'staged')
         for f in WEB:
             if f=='.nojekyll':
                 continue
-            r=api.get(urljoin(base,'' if f=='index.html' else f))
-            assert r.ok and r.body()==(ROOT/f).read_bytes(),(f,r.status)
+            with urlopen(urljoin(base, '' if f=='index.html' else f),timeout=20) as r:
+                assert r.status==200 and r.read()==(ROOT/f).read_bytes(),(f,r.status)
         for w,h in [(1366,900),(390,844),(320,740),(768,1024)]:
             run(b,base,w,h,args.output,args.axe)
         b.close()

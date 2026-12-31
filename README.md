@@ -1,5 +1,7 @@
 # PoseQueue
 
+[Open the portrait planner](https://loaff123.github.io/posequeue/) · [简体中文](#简体中文)
+
 Nine group photos take 12:40 at the fastest pace in the example. Allow 20 more seconds and combined waiting falls from 5,356 to 2,664 person-seconds. Three grandparents finish by 5:32, ahead of their 6:50 departure.
 
 PoseQueue orders portraits for a single photographer. Enter the parties who appear together, time per shot, changeover assumptions and leave times. See every trade-off between finishing early and reducing the sum of individual waits. Pick one to print or export. A party can be one guest or a group that always moves together.
