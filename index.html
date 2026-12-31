@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>PoseQueue · Group portraits</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./app.mjs"></script>
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true">
+          <path
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+            d="M2 12V3h9m14 0h9v9M2 24v9h9m14 0h9v-9"
+          />
+          <circle cx="18" cy="18" r="9" fill="#ffab57" />
+          <circle cx="18" cy="18" r="5" /></svg
+        >PoseQueue
+      </div>
+      <span id="local"></span><button id="lang"></button>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <div id="tag" class="label"></div>
+          <h1 id="title"></h1>
+          <p id="intro"></p>
+        </div>
+        <button id="edit" class="solid"></button>
+      </section>
+      <section id="options" aria-labelledby="choose">
+        <div class="line">
+          <h2 id="choose"></h2>
+          <span id="cap"></span>
+        </div>
+        <div id="choices"></div>
+        <div id="note" role="status"></div>
+      </section>
+      <section id="chart" aria-labelledby="timeline">
+        <div class="line">
+          <h2 id="timeline"></h2>
+          <div id="key"></div>
+        </div>
+        <div id="bars"></div>
+        <div id="current" tabindex="-1"></div>
+      </section>
+      <section id="run" aria-labelledby="order">
+        <div class="line">
+          <h2 id="order"></h2>
+          <div class="actions"><button id="csv"></button><button id="print"></button></div>
+        </div>
+        <div id="list"></div>
+      </section>
+      <details id="help">
+        <summary id="guide"></summary>
+        <p id="rules"></p>
+      </details>
+    </main>
+    <footer><span id="privacy"></span><a href="./LICENSE">MIT</a></footer>
+    <dialog id="dialog" aria-labelledby="editing">
+      <form id="form">
+        <div class="line">
+          <h2 id="editing"></h2>
+          <button type="button" id="cancel"></button>
+        </div>
+        <p id="hint"></p>
+        <div id="numbers"></div>
+        <h3 id="groupTitle"></h3>
+        <div id="people"></div>
+        <button type="button" id="addPerson"></button>
+        <h3 id="shotTitle"></h3>
+        <div id="shots"></div>
+        <button type="button" id="addShot"></button>
+        <div id="files" class="actions">
+          <button type="button" id="reset"></button><button type="button" id="import"></button
+          ><input
+            type="file"
+            id="file"
+            aria-labelledby="import"
+            accept=".json,application/json"
+            hidden
+          /><button type="button" id="save"></button>
+        </div>
+        <div id="commit">
+          <div role="alert" id="invalid"></div>
+          <button type="submit" id="apply" class="solid"></button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>
